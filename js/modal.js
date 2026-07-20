@@ -211,36 +211,59 @@ function openModal(productName){
 
     const product = products[productName];
 
+    // Gambar
     modalImage.src = product.image;
+    modalImage.alt = product.title;
 
+    // Judul
     modalTitle.textContent = product.title;
 
+    // Deskripsi
     modalDescription.textContent = product.description;
 
+    // Badge
     modalBadge.textContent = product.badge;
 
+    // Warna
     modalColors.innerHTML = "";
 
     product.colors.forEach(color => {
 
-    const item = document.createElement("div");
+        const item = document.createElement("div");
 
-    item.className = "color-item";
+        item.className = "color-item";
 
-    item.innerHTML = `
-        <div class="color-dot" style="background:${color.code}"></div>
-        <span>${color.name}</span>
-    `;
+        item.innerHTML = `
+            <div class="color-dot" style="background:${color.code}"></div>
+            <span>${color.name}</span>
+        `;
 
-    modalColors.appendChild(item);
+        modalColors.appendChild(item);
 
-});
+    });
 
-   
+    // ===============================
+    // WHATSAPP
+    // ===============================
+
+    const whatsapp = document.getElementById("modalWhatsapp");
+
+    whatsapp.href =
+        `https://wa.me/6285930466688?text=${encodeURIComponent(
+            `Halo Citra Paint 👋
+
+Saya tertarik dengan produk *${product.title}*.
+
+Boleh minta informasi lebih lanjut mengenai produk ini? Terima kasih.`
+        )}`;
+
+    whatsapp.target = "_blank";
+    whatsapp.rel = "noopener noreferrer";
+
+    // Tampilkan Modal
     modal.classList.add("active");
 
 }
-
 
 // ===============================
 // TUTUP MODAL
@@ -254,7 +277,7 @@ closeModal.onclick = () => {
 
 window.onclick = function(e){
 
-    if(e.target == modal){
+    if(e.target === modal){
 
         modal.classList.remove("active");
 
