@@ -6,7 +6,24 @@
    HERO
 =========================== */
 
-@media (max-width:768px){
+.hero{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 120px 20px 80px;
+
+    overflow: hidden;
+
+    background-image: url("../images/hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
 
 
 /* Desktop besar */
