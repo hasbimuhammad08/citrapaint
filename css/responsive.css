@@ -1,0 +1,67 @@
+@media (max-width:900px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .btn-nav{
+
+        display:none;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    .navbar .wrapper{
+
+        padding:16px 20px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .hero{
+
+        min-height:auto;
+
+        padding:160px 20px 80px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:42px;
+
+    }
+
+    .trust-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about .wrapper{
+
+        flex-direction:column;
+
+    }
+
+}@media (max-width:768px){
+
+    .about-content h2{
+
+        font-size:30px;
+
+        text-align:center;
+
+    }
+
+}

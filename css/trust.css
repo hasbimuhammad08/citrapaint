@@ -1,0 +1,123 @@
+.trust{
+
+    padding:120px 8%;
+
+    background:#fff;
+
+}
+
+.trust-title{
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:70px;
+
+}
+
+.trust-title h2{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.trust-title p{
+
+    color:#666;
+
+    line-height:30px;
+
+}
+
+.trust-container{
+
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+.trust-card{
+
+    flex:1;
+    min-width:280px;
+    max-width:360px;
+
+}
+
+
+.trust-card{
+
+    border:1px solid #ececec;
+
+    border-radius:18px;
+
+    padding:45px 35px;
+
+    transition:.35s;
+
+    background:white;
+
+}
+
+.trust-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+.icon{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.trust-card h3{
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.trust-card p{
+
+    color:#666;
+
+    line-height:30px;
+
+}.trust-card{
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+
+}
+
+.trust-card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.icon{
+
+    transition:.35s;
+
+}
+
+.trust-card:hover .icon{
+
+    transform:scale(1.15) rotate(-8deg);
+
+}

@@ -1,0 +1,32 @@
+/* ===============================
+   CITRA PAINT DESIGN SYSTEM
+================================ */
+
+:root{
+
+    /* COLORS */
+
+    --primary:#1B5E20;
+    --primary-light:#2E7D32;
+
+    --black:#111111;
+    --paragraph:#666666;
+
+    --white:#ffffff;
+    --bg:#F8F8F8;
+
+    --border:#E8E8E8;
+
+    /* RADIUS */
+
+    --radius:20px;
+
+    /* SHADOW */
+
+    --shadow:0 12px 35px rgba(0,0,0,.08);
+
+    /* TRANSITION */
+
+    --transition:.35s ease;
+
+}
